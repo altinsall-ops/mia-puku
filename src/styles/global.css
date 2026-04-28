@@ -333,3 +333,14 @@ footer {
   }
   .footer-right { text-align: center; }
 }
+.lemonsqueezy-button {
+  background-color: var(--accent); /* That nice blush pink */
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.lemonsqueezy-button:hover {
+  transform: scale(1.05);
+}
