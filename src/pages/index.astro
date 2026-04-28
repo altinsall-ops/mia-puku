@@ -1,0 +1,89 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="Mia & Puku">
+  <nav>
+    <a class="nav-logo" href="#">Mia & Puku</a>
+    <ul class="nav-links">
+      <li><a href="#mia">Mia</a></li>
+      <li><a href="#puku">Puku</a></li>
+      <li><a href="#notify">Follow along</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-left">
+      <p class="eyebrow fade-up d1">Hand-drawn · Japan · 2026</p>
+      <h1 class="hero-title fade-up d2">
+        Mia<span class="amp">&amp;</span>Puku
+      </h1>
+      <p class="hero-tagline fade-up d3">
+        Floating through dreams,<br>one sketch at a time.
+      </p>
+      <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="cta-row fade-up d4">
+  <p class="hidden">
+    <label>Don’t fill this out if you're human: <input name="bot-field" /></label>
+  </p>
+  <input id="hero-email" name="email" class="cta-input" type="email" placeholder="Join their next adventure…" required>
+  <button type="submit" class="cta-btn">Keep me posted</button>
+</form>
+      <p class="launch-note fade-up d5">Launching from Japan · 2026</p>
+    </div>
+
+    <div class="hero-right fade-up d3">
+      <div class="glow-circle"></div>
+      <img class="mia-balloons" src="/images/mia-balloons.webp" alt="Mia floating with balloons">
+    </div>
+  </section>
+
+  <section id="mia" class="bubbles-section">
+    <div>
+      <p class="section-label">The Sky Dreamer</p>
+      <h2 class="section-title">Mia <em>&amp;</em> The Bubbles</h2>
+      <p class="section-body">
+        Some bubbles carry secrets from the clouds. Mia spends her afternoons discovering which ones will carry her away.
+      </p>
+    </div>
+    <div>
+      <img class="mia-bubbles-img" src="/images/mia-bubbles.webp" alt="Mia playing with bubbles">
+    </div>
+  </section>
+
+  <section id="puku" class="puku-section">
+    <div>
+      <img class="puku-img" src="/images/puku-strawberry.webp" alt="Puku the mouse with strawberries">
+    </div>
+    <div>
+      <p class="section-label">The Earth Gatherer</p>
+      <h2 class="section-title">Puku's Harvest</h2>
+      <p class="section-body">
+        While Mia dreams in the clouds, Puku finds the magic hidden in the clover and the wild strawberries.
+      </p>
+    </div>
+  </section>
+
+  <div class="philosophy">
+    <p class="philosophy-quote">
+      "Mia is a dreamer who loves the sky. Puku is a collector who loves the earth. Together, they find the magic in the middle."
+    </p>
+    <p class="philosophy-attr">Studio Philosophy</p>
+  </div>
+
+  <section id="notify" class="notify-band">
+    <h2 class="notify-title">Join the Adventure</h2>
+    <p class="notify-sub">
+      Sign up to be the first to know when Mia and Puku launch their first collection of hand-drawn Japanese stationery.
+    </p>
+    <form name="newsletter" method="POST" data-netlify="true" class="cta-row">
+  <input name="email" class="cta-input" type="email" placeholder="Your email address…" required>
+  <button type="submit" class="cta-btn">Subscribe</button>
+</form>
+  </section>
+
+  <footer>
+    <div class="footer-logo">Mia & Puku</div>
+    <div class="footer-right">
+      Crafted with care in Japan<br>© 2026 Studio Mia
+    </div>
+  </footer>
+</Layout>
